@@ -1,0 +1,19 @@
+2026-07-03 09:29:15,814 INFO    ScriptRunner.scriptThread:30296 [wandb_setup.py:_flush():81] Current SDK version is 0.28.0
+2026-07-03 09:29:15,815 INFO    ScriptRunner.scriptThread:30296 [wandb_setup.py:_flush():81] Configure stats pid to 30296
+2026-07-03 09:29:15,815 INFO    ScriptRunner.scriptThread:30296 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-07-03 09:29:15,815 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:setup_run_log_directory():725] Logging user logs to C:\xampp\htdocs\pdf-ai-chatbot\wandb\run-20260703_092915-txjn6sr5\logs\debug.log
+2026-07-03 09:29:15,816 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to C:\xampp\htdocs\pdf-ai-chatbot\wandb\run-20260703_092915-txjn6sr5\logs\debug-internal.log
+2026-07-03 09:29:15,816 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():768] calling init triggers
+2026-07-03 09:29:15,817 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-07-03 09:29:15,817 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():816] starting backend
+2026-07-03 09:29:15,818 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():831] sending inform_init request
+2026-07-03 09:29:16,493 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():836] backend started and connected
+2026-07-03 09:29:16,495 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():906] updated telemetry
+2026-07-03 09:29:16,591 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():929] communicating run to backend with 90.0 second timeout
+2026-07-03 09:29:17,684 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():974] starting run threads in backend
+2026-07-03 09:29:18,088 INFO    ScriptRunner.scriptThread:30296 [wandb_run.py:_console_start():2523] atexit reg
+2026-07-03 09:29:18,088 INFO    ScriptRunner.scriptThread:30296 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-07-03 09:29:18,089 INFO    ScriptRunner.scriptThread:30296 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-07-03 09:29:18,090 INFO    ScriptRunner.scriptThread:30296 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-07-03 09:29:18,100 INFO    ScriptRunner.scriptThread:30296 [wandb_init.py:init():1012] run started, returning control to user process

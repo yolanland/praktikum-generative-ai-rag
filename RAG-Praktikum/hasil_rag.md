@@ -46,4 +46,10 @@ Sebagai acuan pengambilan gambar: Pada tahap produksi (yang merupakan proses int
 ### Pertanyaan 5
 Bagaimana komputer membantu animator setelah proses keyframing selesai?
 **Jawaban AI:**
-Berdasarkan referensi yang diberikan, setelah proses keyframing selesai, komputer membantu animator dengan menghitung serta menghasilkan gambar-gambar perantara (in-between) secara otomatis di antara keyframe yang telah dibuat. Dengan demikian, animator hanya perlu menentukan keyframe sebagai acuan gerakan, sedangkan komputer akan membuat transisi gerakan menjadi lebih halus dan berkesinambungan tanpa harus menggambar setiap frame secara manual.
+Berdasarkan referensi yang diberikan, setelah proses keyframing selesai, komputer akan membantu animator dengan cara menghitung dan membuat sendiri in-between secara otomatis.
+
+Dengan demikian, animator tidak perlu membuat in-between secara manual seperti yang dilakukan dalam animasi tradisional.
+
+📚 Sumber Referensi
+
+• animasi.pdf (Halaman 6)
