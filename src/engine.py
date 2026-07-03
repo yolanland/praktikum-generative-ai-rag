@@ -1,32 +1,25 @@
 import os
 from .processor import load_and_split_pdfs
-from langchain_community.document_loaders import PyPDFLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_chroma import Chroma # UBAH INI: dari community ke langchain-chroma
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_chroma import Chroma
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
 DB_DIR = "./chroma_db"
 
 def get_embeddings():
-    return HuggingFaceEmbeddings(
-        model_name="all-MiniLM-L6-v2",
-        model_kwargs={'device': 'cuda'}
-    )
+    return GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-2")
 
-def get_retriever():
+def get_retriever(top_k=4):
     if os.path.exists(DB_DIR) and os.listdir(DB_DIR):
-        # Memuat database menggunakan library baru
         vectorstore = Chroma(
             persist_directory=DB_DIR,
             embedding_function=get_embeddings()
         )
-        return vectorstore.as_retriever()
+        return vectorstore.as_retriever(search_kwargs={"k": top_k})
     return None
 
-def process_pdfs(pdf_paths):
-    splits = load_and_split_pdfs(pdf_paths) # Memanggil fungsi dari processor.py
+def process_pdfs(pdf_paths, chunk_size=1000, chunk_overlap=200, top_k=4):
+    splits = load_and_split_pdfs(pdf_paths, chunk_size=chunk_size, chunk_overlap=chunk_overlap)
     
-    # Logika penambahan dokumen tetap sama, hanya class Chroma yang sekarang lebih cepat
     if os.path.exists(DB_DIR) and os.listdir(DB_DIR):
         vectorstore = Chroma(persist_directory=DB_DIR, embedding_function=get_embeddings())
         vectorstore.add_documents(splits)
@@ -37,4 +30,4 @@ def process_pdfs(pdf_paths):
             persist_directory=DB_DIR
         )
     
-    return vectorstore.as_retriever()
+    return vectorstore.as_retriever(search_kwargs={"k": top_k})

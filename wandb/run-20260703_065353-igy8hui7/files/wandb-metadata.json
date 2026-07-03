@@ -1,0 +1,28 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.14.5",
+  "startedAt": "2026-07-02T23:53:53.190362Z",
+  "program": "C:\\xampp\\htdocs\\pdf-ai-chatbot\\app.py",
+  "codePath": "app.py",
+  "codePathLocal": "app.py",
+  "git": {
+    "remote": "https://github.com/ronggobp/pdf-ai-chatbot.git",
+    "commit": "f695dd4802ee2592196d052d489f85b74d26d5f3"
+  },
+  "email": "sitiyolandahareniza@gmail.com",
+  "root": "C:\\xampp\\htdocs\\pdf-ai-chatbot",
+  "host": "LaptopYola",
+  "executable": "C:\\xampp\\htdocs\\pdf-ai-chatbot\\venv\\Scripts\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "175005569024",
+      "used": "170727305216"
+    }
+  },
+  "memory": {
+    "total": "16407719936"
+  },
+  "writerId": "eyqbfkfzhl9rd9u3g7075evbfh8y3qle"
+}

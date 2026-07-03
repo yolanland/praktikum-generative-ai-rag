@@ -1,41 +1,41 @@
-# 🤖 Pro AI Research Assistant - GPU Accelerated (GTX 1050 Ti)
+# 🤖 Pro AI Research Assistant - Praktikum RAG (Google Gemini)
 
-Aplikasi Chatbot PDF cerdas berbasis **RAG (Retrieval-Augmented Generation)** yang dioptimasi untuk menjalankan proses berat secara lokal pada hardware NVIDIA namun tetap memiliki kecepatan respon kilat menggunakan teknologi Cloud.
-
-
+Aplikasi Chatbot PDF cerdas berbasis **RAG (Retrieval-Augmented Generation)** yang dimodifikasi khusus untuk memenuhi penugasan praktikum AI Generatif menggunakan keseluruhan Infrastruktur Google.
 
 ## 🌟 Fitur Utama
 - **Multi-PDF Support**: Mampu mengunggah dan menganalisis banyak dokumen sekaligus secara simultan.
-- **Persistent Memory**: Menggunakan **ChromaDB** untuk menyimpan database vektor secara permanen di disk, sehingga data tetap ada meskipun aplikasi dimatikan.
-- **Chat History**: Memiliki ingatan percakapan layaknya ChatGPT, memungkinkan diskusi yang mengalir dan kontekstual.
-- **GPU Inference**: Proses *embedding* (konversi teks ke vektor) dilakukan 100% pada **NVIDIA GTX 1050 Ti** menggunakan CUDA untuk performa maksimal.
-- **Lightning Fast Response**: Menggunakan **Groq API (Llama 3.3-70b)** sebagai otak penalaran utama dengan kecepatan ribuan token per menit.
+- **Two AI Modes**: Komparasi secara langsung antara metode **Baseline (Gemini Murni)** dan metode **RAG (Gemini + ChromaDB)** dalam satu interface.
+- **Dynamic Parameters**: Pengaturan eksperimen *Chunk Size*, *Chunk Overlap*, dan *Top-K* Retriever langsung dijalankan secara statis melalui UI sidebar.
+- **Experiment Tracking**: Setiap obrolan dan respons diekstrak bersama metrik model (Timestamp, Hyperparameters) dan dikirim secara otomatis ke dasbor analitik **Weights & Biases (W&B)**.
+- **Cloud Google Engines**: Proses *embedding* dan konversi vektor 100% menggunakan API Generative AI milik Google, membuang beban komputasi lokal sebelumnya.
 
-## 🛠️ Tech Stack
-- **Framework**: LangChain v0.3.13 (LTS Version).
-- **Vector Store**: `langchain-chroma` (Partner Package terbaru 2026).
-- **Embedding Model**: `all-MiniLM-L6-v2` (Running on Local CUDA).
-- **LLM**: Meta Llama 3.3 via Groq Cloud.
+## 🛠️ Tech Stack Modifikasi Praktikum
+- **Framework**: LangChain v1.3.x (Ecosystem Modern).
+- **Vector Store**: `langchain-chroma`.
+- **Embedding Model**: `GoogleGenerativeAIEmbeddings` (`models/gemini-embedding-2`).
+- **LLM**: Google Gemini (`gemini-3.5-flash`).
+- **Monitoring**: Weights & Biases (`wandb`).
 - **Interface**: Streamlit.
-
-## 📋 Prasyarat Sistem
-- **OS**: Windows 11 dengan WSL2 (Ubuntu 24.04 LTS).
-- **GPU**: NVIDIA GeForce GTX 1050 Ti (Min. 4GB VRAM).
-- **Python**: v3.11 (Conda Environment).
 
 ## 🚀 Instalasi & Penggunaan
 
-1. **Kloning Proyek & Masuk ke Folder**
+1. **Persiapan Virtual Environment & Dependency**
    ```bash
-   git clone [https://github.com/ronggobp/pdf-ai-chatbot.git](https://github.com/ronggobp/pdf-ai-chatbot.git)
-   cd pdf-ai-chatbot
-
-2. **Setup Environment**
-   conda activate ai_proyek
    pip install -r requirements.txt
+   ```
 
-3. **Konfigurasi API Key Buat file .env dan masukkan kunci Groq Anda:**
-   GROQ_API_KEY=gsk_your_key_here
+2. **Konfigurasi API Key**
+   Buat file `.env` di direktori utama, lalu masukkan _secred credentials_ Anda:
+   ```env
+   GOOGLE_API_KEY=AIzaSy_Ganti_Kunci_Ini
+   WANDB_API_KEY=Kunci_Wandb_Anda_Disini
+   ```
 
-4. **Jalankan Aplikasi**
+3. **Jalankan Aplikasi Streamlit**
+   Pastikan folder `./chroma_db` telah dibersihkan di setiap awal sesi eksperimen.
+   ```bash
    streamlit run app.py
+   ```
+
+4. **Metodologi Pengujian di Dasbor W&B**
+   Tabel hasil yang ada di `rag-praktikum-minggu11` akan menjadi data referensi perbandingan `hasil_baseline.md` vs `hasil_rag.md` pada laporan Anda.

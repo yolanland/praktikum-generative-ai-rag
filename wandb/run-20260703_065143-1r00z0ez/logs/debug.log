@@ -1,0 +1,21 @@
+2026-07-03 06:51:43,668 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:setup_run_log_directory():725] Logging user logs to C:\xampp\htdocs\pdf-ai-chatbot\wandb\run-20260703_065143-1r00z0ez\logs\debug.log
+2026-07-03 06:51:43,669 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to C:\xampp\htdocs\pdf-ai-chatbot\wandb\run-20260703_065143-1r00z0ez\logs\debug-internal.log
+2026-07-03 06:51:43,669 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():768] calling init triggers
+2026-07-03 06:51:43,669 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-07-03 06:51:43,669 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():816] starting backend
+2026-07-03 06:51:43,670 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():831] sending inform_init request
+2026-07-03 06:51:44,169 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():836] backend started and connected
+2026-07-03 06:51:44,171 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():906] updated telemetry
+2026-07-03 06:51:44,262 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():929] communicating run to backend with 90.0 second timeout
+2026-07-03 06:51:44,691 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():974] starting run threads in backend
+2026-07-03 06:51:45,034 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_console_start():2523] atexit reg
+2026-07-03 06:51:45,035 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-07-03 06:51:45,036 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-07-03 06:51:45,036 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-07-03 06:51:45,040 INFO    ScriptRunner.scriptThread:26836 [wandb_init.py:init():1012] run started, returning control to user process
+2026-07-03 06:51:45,042 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_finish():2285] finishing run sitiyolandahareniza-stikomelrahma/rag-praktikum-minggu11/1r00z0ez
+2026-07-03 06:51:45,044 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_atexit_cleanup():2490] got exitcode: 0
+2026-07-03 06:51:45,045 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_restore():2472] restore
+2026-07-03 06:51:45,045 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_restore():2478] restore done
+2026-07-03 06:51:46,710 INFO    ScriptRunner.scriptThread:26836 [wandb_run.py:_footer_sync_info():3895] logging synced files
